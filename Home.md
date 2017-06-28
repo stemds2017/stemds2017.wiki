@@ -2,6 +2,9 @@ Welcome to the wiki of the STEM CAMP 2017!
 
 ## Data
 
+Access the data 
+https://platform.bop.nyc/authentication/signin
+
 Data how to guide
 https://github.com/BillionOysterProject/docs/wiki/Data-How-To-Guide
 
