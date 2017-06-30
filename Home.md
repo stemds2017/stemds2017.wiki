@@ -9,6 +9,11 @@ https://docs.google.com/document/d/1ruR6YgesdCDrLzvu3YAts2omvPPncldTwd5tY9EYAMY/
 Dr. Parisi
 https://github.com/fparisi/STEM-sample-code-and-data
 
+## Content
+
+Pre-camp exercise
+https://docs.google.com/presentation/d/1dXBtVBuSKboubV25NGWYW6Z7CMwciK_8pPEL4kK-T4g/edit
+
 ## Google Drive
 
 https://drive.google.com/drive/folders/0B5WbnMthEndzWjRmMmNWOHJVRGc
