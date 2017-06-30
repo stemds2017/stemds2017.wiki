@@ -1,5 +1,10 @@
 Welcome to the wiki of the STEM CAMP 2017!
 
+## GitHub
+
+Dr. Parisi
+https://github.com/fparisi/STEM-sample-code-and-data
+
 ## Tools
 
 Python 3.6.1 https://www.python.org/downloads/
@@ -7,6 +12,8 @@ Python 3.6.1 https://www.python.org/downloads/
 Anaconda https://www.continuum.io/downloads#windows
 
 SublimeText https://www.sublimetext.com/
+
+GitHub https://github.com
 
 ## Data
 
