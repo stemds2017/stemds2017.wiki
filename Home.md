@@ -1,10 +1,19 @@
 Welcome to the wiki of the STEM CAMP 2017!
 
+## Outline
+
+https://docs.google.com/document/d/1ruR6YgesdCDrLzvu3YAts2omvPPncldTwd5tY9EYAMY/edit?ts=594e8a34
+
 ## GitHub
 
 Dr. Parisi
 https://github.com/fparisi/STEM-sample-code-and-data
 
+## Google Drive
+
+https://drive.google.com/drive/folders/0B5WbnMthEndzWjRmMmNWOHJVRGc
+
+Schedule https://docs.google.com/spreadsheets/d/1hy-HcxM0FkmhMxuP1heH8zusjcT_YtRWL117oIPgKk4/edit#gid=997345517
 ## Tools
 
 Python 3.6.1 https://www.python.org/downloads/
@@ -37,3 +46,11 @@ https://www.flickr.com/photos/nyhf/sets/72157683204769971/page1
 
 Bloomberg conference
 http://first.bloomberglp.com/documents/d4gx2017CfPGM.pdf
+
+## Documents from last year
+
+Heroku
+http://stem-2016.herokuapp.com/
+
+Google Drive
+https://drive.google.com/drive/folders/0B0gaMpg7OXOEME10Zi1pcnBfbzg
