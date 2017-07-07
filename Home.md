@@ -4,7 +4,16 @@ Welcome to the wiki of the STEM CAMP 2017!
 
 https://docs.google.com/document/d/1ruR6YgesdCDrLzvu3YAts2omvPPncldTwd5tY9EYAMY/edit?ts=594e8a34
 
+### Slides
+
+Public 
+
+Private
+https://docs.google.com/presentation/d/1C-1L6iZ6kpaWoOYi2AjOfIPmkvhO8mtEU1zgUiuCt54/edit#slide=id.g1f7fd20c1d_0_50
+
 ## GitHub
+
+Stem 2017 https://github.com/stemds2017/stemds2017
 
 Dr. Parisi
 https://github.com/fparisi/STEM-sample-code-and-data
