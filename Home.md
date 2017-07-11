@@ -56,6 +56,9 @@ https://drive.google.com/file/d/0Bzf_STNcTtRmZF9ldmdWRzcxdFk/view
 Students research science projects
 https://www.flickr.com/photos/nyhf/sets/72157683204769971/page1
 
+Sample BOP Data
+https://github.com/fparisi/STEM-sample-code-and-data/blob/master/bopsample.csv
+
 ## Conference
 
 Bloomberg conference
