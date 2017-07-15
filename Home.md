@@ -59,8 +59,8 @@ https://www.flickr.com/photos/nyhf/sets/72157683204769971/page1
 Sample BOP Data  
 https://github.com/fparisi/STEM-sample-code-and-data/blob/master/bopsample.csv
 
-Working with BOP Data  
-
+Analyzing BOP Data  
+https://github.com/stemds2017/stemds2017/blob/master/BOP%2BData%2BAnalysis.ipynb
 
 ## Conference
 
