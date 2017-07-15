@@ -58,6 +58,7 @@ https://www.flickr.com/photos/nyhf/sets/72157683204769971/page1
 
 Sample BOP Data  
 https://github.com/stemds2017/stemds2017/blob/master/expeditions2016.csv
+https://github.com/stemds2017/stemds2017/blob/master/expeditions2017.csv
 
 Analyzing BOP Data  
 https://github.com/stemds2017/stemds2017/blob/master/BOP%2BData%2BAnalysis.ipynb
